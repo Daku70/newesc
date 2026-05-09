@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurora-aerocity.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Disallow admin/debug routes
+Disallow: /api/
+Disallow: /_debug/
+Disallow: /__hot__
+Disallow: /dist/
